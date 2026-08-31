@@ -15,19 +15,29 @@ DSH（DeepSeek Harness）客户端插件：在对话界面左侧提供一个工�
 
 ## 安装
 
+**方法一：自己装（一条命令）**
+
 ```sh
 dsh plugin --profile web add dsh-plugin-session-console-sleepcat
 ```
 
-然后在 profile 的 `cordis.patch.yml` 里启用该行：
+装完后还需要在 profile 的 `cordis.patch.yml` 里加一行启用（如果不会改，用方法二）。
 
-```yaml
-- insert:
-    - id: session-console
-      name: dsh-plugin-session-console-sleepcat
+**方法二：让 AI 帮你装（推荐给新手）**
+
+把下面这段话**原样复制**发给你的 DSH 助手（或其他 AI 助手），它会帮你完成全部安装：
+
+```
+请帮我安装 dsh-plugin-session-console-sleepcat 插件：
+1. 执行 dsh plugin --profile web add dsh-plugin-session-console-sleepcat 安装它（若因缺少 pnpm 失败，请想办法把该 npm 包装进 profile）
+2. 在 profile 的 cordis.patch.yml 中追加启用行：
+   - insert:
+       - id: session-console
+         name: dsh-plugin-session-console-sleepcat
+3. 重启 dsh web，并确认插件正常加载
 ```
 
-重启 `dsh web` 生效（浏览器硬刷新 `Ctrl+Shift+R`）。
+装好后重启 `dsh web`，浏览器硬刷新（`Ctrl+Shift+R`）即可看到效果。
 
 ## 使用
 
