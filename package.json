@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-session-console-sleepcat",
-  "version": "0.17.3",
+  "version": "0.17.4",
   "description": "DSH client UI plugin: a questions console for the current session (full history with jump-to-locate, per-question AI Q&A detail), and per-question collapse/expand of the model's working process.",
   "type": "module",
   "main": "lib/index.js",
