@@ -17,7 +17,9 @@ DSH（DeepSeek Harness）**客户端 UI 插件**：对话内部的**小型工具
   - 回答收起：模型回答完成后自动收起过程（默认开启）
 - 纯客户端插件，无 Host 侧能力；数据来自浏览器内会话快照（`ctx.sessions` → `ConversationSnapshot`），实时跟随当前会话。
 
-## 安装（npm 发布后）
+## 安装
+
+从 npm 安装（已发布，`dsh-plugin-session-console-sleepcat@0.17.4`）：
 
 ```sh
 dsh plugin --profile web add dsh-plugin-session-console-sleepcat
@@ -33,14 +35,6 @@ dsh plugin --profile web add dsh-plugin-session-console-sleepcat
 
 重启 `dsh web` 生效（浏览器请硬刷新 `Ctrl+Shift+R`）。
 
-## 本地开发安装（未发布时）
-
-```sh
-dsh plugin --profile web add "file:E:/Project/dsh-space/search-one/dsh-plugin-session-console"
-```
-
-同样在 `cordis.patch.yml` 加行后重启。
-
 ## 使用
 
 1. 进入任意会话，对话区左侧出现嵌入式工具栏（或收起态的小猫按钮）；
@@ -55,14 +49,19 @@ dsh plugin --profile web add "file:E:/Project/dsh-space/search-one/dsh-plugin-se
 - `lib/index.js` —— Host 半身（no-op；仅用于让加载器启用 client bundle）。
 - 本地改完 `lib/client.js` 后重启 profile 生效（当前 profile 的 HMR 处于 disabled 状态）。
 
-## 发布（npm）
+## 发布新版本（维护者）
 
 ```sh
-npm login --registry https://registry.npmjs.org
+# 1. 修改 package.json 版本号
+# 2. 发布到 npm
 npm publish --registry https://registry.npmjs.org
+# 3. 同步 GitHub（代码 + 版本标签）
+git push
+git tag v<版本号>
+git push origin v<版本号>
 ```
 
-包名 `dsh-plugin-session-console-sleepcat` 已在 npm 验证可用（未占用）。
+包名 `dsh-plugin-session-console-sleepcat` 已发布到 npm（当前版本 0.17.4）。
 
 ## 原理摘要（接口依据）
 
