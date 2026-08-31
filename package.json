@@ -1,0 +1,42 @@
+{
+  "name": "dsh-plugin-session-console-sleepcat",
+  "version": "0.17.3",
+  "description": "DSH client UI plugin: a questions console for the current session (full history with jump-to-locate, per-question AI Q&A detail), and per-question collapse/expand of the model's working process.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib"
+  ],
+  "dsh": {
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ],
+      "platform": "web",
+      "external": [
+        "@deepseek-ai/dsh-client-runtime/client"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-client-runtime": "^0.1.1-rc.2"
+  },
+  "keywords": [
+    "dsh",
+    "cordis",
+    "plugin",
+    "client",
+    "session",
+    "conversation"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
