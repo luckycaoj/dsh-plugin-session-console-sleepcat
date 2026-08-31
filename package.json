@@ -36,6 +36,11 @@
     "conversation"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luckycaoj/dsh-plugin-session-console-sleepcat.git"
+  },
+  "homepage": "https://github.com/luckycaoj/dsh-plugin-session-console-sleepcat",
   "publishConfig": {
     "access": "public"
   }
