@@ -1,6 +1,6 @@
 # dsh-plugin-session-console-sleepcat
 <center>
-<img src="icon-v2.png" alt="dsh-plugin-session-console-sleepcat" width="128">
+    <img src="icon-v2.png" alt="dsh-plugin-session-console-sleepcat" width="128">
 </center>
 DSH（DeepSeek Harness）**客户端 UI 插件**：对话内部的**小型工具栏**（工具坞）+ 会话记录工具，带一只睡觉小猫。
 
